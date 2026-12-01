@@ -2,6 +2,8 @@
 node_modules/
 
 # Environment (keep example templates)
+.env
+.env.*
 !.env.example
 !.env*.example
 
@@ -21,6 +23,7 @@ Desktop.ini
 
 # IDE / editors
 .idea/
+.vscode/
 *.swp
 *.swo
 *~
@@ -89,4 +92,3 @@ docker-compose.override.yml
 
 # --- Admin (Next.js) ---
 admin/.next/
-config.bat
